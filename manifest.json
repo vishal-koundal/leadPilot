@@ -13,6 +13,24 @@
     "48": "images/icon-48.png",
     "128": "images/icon-128.png"
   },
+  "permissions": ["scripting"],
+  "host_permissions": [
+    "*://www.google.com/maps*",
+    "*://*.google.com/maps*",
+    "*://www.google.co.in/maps*",
+    "*://*.google.co.in/maps*",
+    "*://www.google.co.uk/maps*",
+    "*://*.google.co.uk/maps*",
+    "*://www.google.ca/maps*",
+    "*://*.google.ca/maps*",
+    "*://www.google.com.au/maps*",
+    "*://*.google.com.au/maps*",
+    "*://maps.google.com/*",
+    "*://maps.google.co.in/*",
+    "*://maps.google.co.uk/*",
+    "*://maps.google.ca/*",
+    "*://maps.google.com.au/*"
+  ],
   "content_scripts": [
     {
       "matches": [

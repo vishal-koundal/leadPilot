@@ -325,16 +325,28 @@
   }
 
   chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
+    if (message && message.msg === "status") {
+      sendResponse({
+        ok: true,
+        running,
+        stopping: running && stopRequested,
+        count: leads.length,
+      });
+      return;
+    }
     if (message && message.msg === "start") {
       if (!running) {
         leads = [];
         csvDownloaded = false;
         run();
       }
-    } else if (message && message.msg === "stop") {
+      sendResponse({ ok: true });
+      return;
+    }
+    if (message && message.msg === "stop") {
       // Let run() finish the current extraction and perform the single final download.
       stopRequested = true;
-
+      sendResponse({ ok: true });
     }
   });
 })();
