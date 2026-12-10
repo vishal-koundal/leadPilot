@@ -1,4 +1,5 @@
 # LeadPilot — Google Maps Lead Exporter
+<a href="https://www.buymeacoffee.com/iamvishall.choudhary" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 **Find leads. Grow business.**
 
@@ -74,3 +75,6 @@ The project license is in [LICENSE](LICENSE). Before publishing, replace the cop
 
 - **GitHub:** https://github.com/vishal-koundal/leadpilot
 - **Support:** https://buymeacoffee.com/iamvishall.choudhary
+
+<a href="https://www.buymeacoffee.com/iamvishall.choudhary" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+
