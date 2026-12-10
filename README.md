@@ -9,6 +9,21 @@ LeadPilot is a lightweight, open-source Chrome extension that collects publicly 
 
 [![GitHub stars](https://img.shields.io/github/stars/vishal-koundal/leadpilot?style=social)](https://github.com/vishal-koundal/leadpilot)
 
+## Demo
+
+https://github.com/user-attachments/assets/638c3def-0304-44e0-9871-7a52e996e246
+
+## Screenshots
+
+### LeadPilot Dashboard
+![LeadPilot Dashboard](app-screenshots/home.png)
+
+### Google Maps Lead Collection
+![Google Maps](app-screenshots/google-maps.png)
+
+### Lead Export
+![CSV Export](app-screenshots/leads-export.png)
+
 ## Features
 
 - Collect business name, category, rating, review count, address, phone, website, status, coordinates, Plus Code and Maps URL when those details are available.
