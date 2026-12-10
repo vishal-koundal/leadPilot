@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071b16">
+  <title>LeadPilot — Google Maps Lead Exporter</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="LeadPilot home">
+        <span class="brand-mark">LP</span>
+        <span><strong>LeadPilot</strong><small>GOOGLE MAPS LEAD FINDER</small></span>
+      </a>
+      <span class="version">OPEN SOURCE</span>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="eyebrow"><span class="pulse"></span> GOOGLE MAPS ONLY</div>
+      <h1>Turn map searches<br><em>into leads.</em></h1>
+      <p class="intro">Collect business details from your current Google Maps search and export them to a CSV file.</p>
+    </section>
+
+    <section class="status-card" aria-live="polite">
+      <div class="status-icon" id="statusIcon">◎</div>
+      <div class="status-copy">
+        <strong id="statusTitle">Checking current tab…</strong>
+        <span id="statusText">Open Google Maps and search for a business category.</span>
+      </div>
+      <span class="status-dot" id="statusDot"></span>
+    </section>
+
+    <section class="actions">
+      <a class="button button-secondary" id="openMaps" href="https://www.google.com/maps" target="_blank" rel="noreferrer">Open Google Maps <span>↗</span></a>
+      <button class="button button-primary" id="start" type="button" disabled>Start grabbing leads <span>→</span></button>
+      <button class="button button-stop" id="stop" type="button" hidden>Stop grabbing leads</button>
+      <p class="hint" id="hint">Search Google Maps first, for example: “Property dealers in Jalandhar”.</p>
+    </section>
+
+    <section class="export-card">
+      <div><span class="mini-label">EXPORT FORMAT</span><strong>CSV spreadsheet</strong></div>
+      <span class="csv-pill">.CSV</span>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-links">
+        <a href="https://github.com/vishal-koundal/leadpilot" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+        <a href="setup.html" target="_blank">Setup guide</a>
+        <a href="https://buymeacoffee.com/iamvishall.choudhary" target="_blank" rel="noreferrer">Buy me a coffee ☕</a>
+      </div>
+      <p>Free & open source · Made for the community</p>
+    </footer>
+  </main>
+  <script src="js/popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "LeadPilot — Google Maps Lead Exporter",
+  "description": "Open-source tool to collect business details from Google Maps search results and export them to CSV.",
+  "version": "2.0.0",
+  "short_name": "LeadPilot",
+  "action": {
+    "default_title": "LeadPilot",
+    "default_popup": "dashboard.html"
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "48": "images/icon-48.png",
+    "128": "images/icon-128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://www.google.com/maps*",
+        "*://*.google.com/maps*",
+        "*://www.google.co.in/maps*",
+        "*://*.google.co.in/maps*",
+        "*://www.google.co.uk/maps*",
+        "*://*.google.co.uk/maps*",
+        "*://www.google.ca/maps*",
+        "*://*.google.ca/maps*",
+        "*://www.google.com.au/maps*",
+        "*://*.google.com.au/maps*",
+        "*://maps.google.com/*",
+        "*://maps.google.co.in/*",
+        "*://maps.google.co.uk/*",
+        "*://maps.google.ca/*",
+        "*://maps.google.com.au/*"
+      ],
+      "js": [
+        "js/content_maps.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background-wrapper.js"
+  }
+}
